@@ -1,0 +1,19 @@
+# storefront-citation-collector
+
+> Collects and archives deduplicated citations for ecommerce architecture notes.
+
+## What this repository proves
+
+User outcome: A typed workflow for traceable ecommerce research citations.
+Use case: storefront research
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: web.search, web.scrape, embeddings, ai.rerank, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `tests/__init__.py`, `tests/test_citation_collector.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
